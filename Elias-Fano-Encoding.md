@@ -33,3 +33,6 @@ Quindi, in pseudo codice, l'algoritmo è il seguente:
    `lowerBits[i]  = li`
 
    `higherBits[hi+1] = 1 `
+
+## Complessità
+Lo spazio occupato per tale struttura è quindi _2n+n*(log2(u/n)) bits_. _2n_ è infatti lo spazio del vettore _High_, mentre _log2(u/n)*n_ è lo spazio del vettore Low. E' un ottimo risultato, in quanto il lower bound per la complessità spaziale di una sequenza di _n_ interi con massimo valore _u_ è _n*log2(u/n)+O(n)_.
