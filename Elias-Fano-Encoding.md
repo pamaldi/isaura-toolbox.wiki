@@ -36,3 +36,10 @@ Quindi, in pseudo codice, l'algoritmo è il seguente:
 
 ## Complessità
 Lo spazio occupato per tale struttura è quindi _2n+n*(log2(u/n)) bits_. _2n_ è infatti lo spazio del vettore _High_, mentre _log2(u/n)*n_ è lo spazio del vettore Low. E' un ottimo risultato, in quanto il lower bound per la complessità spaziale di una sequenza di _n_ interi con massimo valore _u_ è _n*log2(u/n)+O(n)_.
+
+## Esempio.
+Consideriamo la sequenza ordinata 2,3,5,7,11,13,24.
+Essendo la sequenza lunga 7 e il numero massimo 24, ogni intero decodificato ha: una high part di |log2(7)|=3 bits e una low part di |log2(24)| - |log2(7)| = 5-3 =2 bits.
+2 = 000 10
+3 = 000 11
+5 =  
