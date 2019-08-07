@@ -40,6 +40,10 @@ Lo spazio occupato per tale struttura è quindi _2n+n*(log2(u/n)) bits_. _2n_ è
 ## Esempio.
 Consideriamo la sequenza ordinata 2,3,5,7,11,13,24.
 Essendo la sequenza lunga 7 e il numero massimo 24, ogni intero decodificato ha: una high part di |log2(7)|=3 bits e una low part di |log2(24)| - |log2(7)| = 5-3 =2 bits.
-2 = 000 10
-3 = 000 11
-5 =  
+* 2  = 000 10
+* 3  = 000 11
+* 5  = 001 10
+* 7  = 001 11
+* 11 = 010 11
+* 13 = 011 01
+* 24 = 110 00 
