@@ -11,10 +11,23 @@ Abbiamo quindi due vettori: un vettore di low-parts _L [l1,l2,….ln]_ che occup
 * In questo modo il vettore _H_ avrà _2n_ _bits_: _n bits_ sono relativi agli stop bits e _n_ agli "1" che rappresentano la sequenza.
 
 Quindi, in pseudo codice, l'algoritmo è il seguente:
-S := {S0,S1,…,Sn-1} 
-n:= len(S)
-u = Sn-1
-lowerBits={}
-higherBits={2n}
-for i = 0,…, 2n 1 do
-  higherBits[i] = 0;
+
+`S := {S0,S1,…,Sn-1}`
+
+`n:= len(S)`
+
+`u = Sn-1`
+
+`lowerBits={}`
+
+`higherBits={2n}`
+
+`for i = 0,…, 2n-1 do`
+
+  `higherBits[i] = 0;`
+
+`for i = 0,…, n-1 do`
+
+   `lowerBits[i]  = li`
+
+   `higherBits[hi+1] = 1 `
