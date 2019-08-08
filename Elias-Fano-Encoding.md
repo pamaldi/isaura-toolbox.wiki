@@ -35,7 +35,8 @@ Quindi, in pseudo codice, l'algoritmo è il seguente:
    `higherBits[hi+1] = 1 `
 
 ## Complessità
-Lo spazio occupato per tale struttura è quindi _2n+n*(log2(u/n)) bits_. _2n_ è infatti lo spazio del vettore _High_, mentre _log2(u/n)*n_ è lo spazio del vettore Low. E' un ottimo risultato, in quanto il lower bound per la complessità spaziale di una sequenza di _n_ interi con massimo valore _u_ è _n*log2(u/n)+O(n)_.
+Lo spazio occupato per tale struttura è quindi _2n+n*(log2(u/n)) bits_. _2n_ è infatti lo spazio del vettore _High_, mentre _log2(u/n)*n_ è lo spazio del vettore Low. E' un ottimo risultato, in quanto il lower bound per la complessità spaziale di un bit vector _b(n,u)_ - vale a dire una sequenza di bit di lunghezza _n_ con _u_ bits settati ad 1 -  è _n*log2(u/n)+O(n)_.
+Dal momento che la complessità spaziale è vicina al teorico lower bound, la struttura Elias Fano è inclusa in quelle che vengono definite quasi su
 
 ## Esempio.
 Consideriamo la sequenza ordinata 2,3,5,7,11,13,24.
