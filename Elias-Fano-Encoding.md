@@ -48,3 +48,11 @@ Essendo la sequenza lunga 7 e il numero massimo 24, ogni intero decodificato ha:
 * 11 = 010 11
 * 13 = 011 01
 * 24 = 110 00 
+
+Il vettore di lowbits è il seguente: 10111011110100, vale a dire la concatenazione dei low bits dei singoli elementi della sequenza.
+Il vettore di high bits, invece, si ottiene in questo modo:
+* si parte da un vettore di 2*7 bits settati a zero 00000000000000
+* si esamina il primo high bit, pari a 000 e si setta 1 al valore 0 (hi+i: 0+0): 10000000000000
+* si esamina il secondo high bit, pari a 000 e si setta 1 al valore 1 (hi+i: 0+1): 11000000000000
+* si esamina il terzo high bit, pari a 001 e si setta 1 al valore 3 (hi+i: 1+2): 11010000000000
+così fino ad arrivare a 11011010100010
